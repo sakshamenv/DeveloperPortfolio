@@ -1,0 +1,12 @@
+Saksham Bhardwaj | 2601010108 | 2026-12-29
+--------------------------------------------
+CPU: 13th Gen Intel(R) Core(TM) i5-13420H
+Cores: 6
+RAM: 7.6Gi total, 609Mi used
+
+Top 3 processes by CPU usage
+ %CPU     PID COMMAND
+64.7    2158 xterm
+44.4    2154 Xvfb
+ 3.0    2144 xvfb-run
+Report generated successfully.
