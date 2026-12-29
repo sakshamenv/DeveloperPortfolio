@@ -27,5 +27,8 @@ git log --oneline
 
 The backup script writes a timestamped tar.gz archive outside the project. It rejects missing folders and records failures in the same log as successful runs. The JSON files are snapshots, so the Python analysis also works offline.
 
-[Binary arithmetic](Screenshots/binary.png) · [Roadmap](Screenshots/roadmap.png)
- · [Repository setup](Screenshots/setup.png)
+## More evidence
+
+- [Repository creation and clone](Screenshots/setup.png) · [Public repository](Screenshots/repository.png) · [Commits and Pages configuration](Screenshots/history.png)
+- [Binary arithmetic](Screenshots/binary.png) · [Semester roadmap](Screenshots/roadmap.png)
+- [GitHub profile](Screenshots/github_profile.png) · [LinkedIn profile](Screenshots/linkedin_profile.png) · [Live website](Screenshots/website.png)
