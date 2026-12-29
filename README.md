@@ -31,4 +31,4 @@ The backup script writes a timestamped tar.gz archive outside the project. It re
 
 - [Repository creation and clone](Screenshots/setup.png) · [Public repository](Screenshots/repository.png) · [Commits and Pages configuration](Screenshots/history.png)
 - [Binary arithmetic](Screenshots/binary.png) · [Semester roadmap](Screenshots/roadmap.png)
-- [GitHub profile](Screenshots/github_profile.png) · [LinkedIn profile](Screenshots/linkedin_profile.png) · [Live website](Screenshots/website.png)
+- [GitHub profile](Screenshots/github_profile.png) · [LinkedIn profile](Screenshots/linkedin_profile.png) · [LinkedIn project](Screenshots/linkedin_project.png) · [Live website](Screenshots/website.png)
